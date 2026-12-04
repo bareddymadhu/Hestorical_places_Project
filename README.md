@@ -36,6 +36,14 @@ The project aims to make discovering historical landmarks simple, engaging, and 
 - **Login Page:** User login interface.
 - **User-Friendly Design:** Simple navigation and clean layout.
 
+## 🚧 Project Status
+
+<badge>Under Development</badge>
+
+This website is currently under construction. Some features and improvements are still in progress. The project will be updated with additional content, enhanced design, and improved functionality.
+
+Stay tuned for future updates!
+
 ## 🖥️ Website Screenshots
 
 ### 1. Introduction Page
