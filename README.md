@@ -72,12 +72,7 @@ The login page provides an interface for users to sign in.
 
 ![Login Page](https://github.com/user-attachments/assets/5ad5a28f-7d97-4a76-888c-abd4b371b353)
 
-## 🛠️ Technologies Used
 
-- HTML5
-- CSS3
-
-*Add JavaScript or other technologies here if they are actually used in your project.*
 
 ## 📂 Project Structure
 
