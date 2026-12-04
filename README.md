@@ -89,8 +89,6 @@ Historical-Places-Project/
 └── README.md
 ```
 
-*Update this structure to match your actual project files.*
-
 ## 🚀 How to Run the Project
 
 1. Clone the repository:
