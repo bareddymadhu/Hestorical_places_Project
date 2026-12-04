@@ -8,6 +8,26 @@ Explore India's rich history, architecture, and cultural heritage through an int
 
 The project aims to make discovering historical landmarks simple, engaging, and accessible.
 
+## 🛠️ Technologies Used
+
+### Frontend Development
+- **HTML5** – Used to create and structure the web pages.
+- **CSS3** – Used for styling, layouts, colours, and visual design.
+
+### Development Tools
+- **Visual Studio Code (VS Code)** – Used as the code editor for writing and managing project files.
+- **Git Bash** – Used to execute Git commands and manage version control.
+- **Git** – Used for source code version control and tracking project changes.
+- **GitHub** – Used to host the project repository and manage source code.
+
+## 💻 Development Environment
+
+- **Code Editor:** Visual Studio Code
+- **Version Control:** Git
+- **Command-Line Tool:** Git Bash
+- **Repository Hosting:** GitHub
+- **Languages:** HTML5, CSS3
+
 ## ✨ Features
 
 - **Introduction Page:** Welcoming landing page that introduces the website.
@@ -73,7 +93,7 @@ Historical-Places-Project/
 1. Clone the repository:
 
    ```bash
-   git clone 
+   git clone https://github.com/bareddymadhu/Hestorical_places_Project
    ```
 
 2. Open the project folder:
